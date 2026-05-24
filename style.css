@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background: #fff;
+    color: #333;
+}
+.hero{
+    height: 400px;
+    background: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200')
+    center/cover no-repeat;
+    position: relative;
+}
+.overlay{
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.overlay h1{
+    color: white;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.overlay button{
+    padding: 12px 25px;
+    border: none;
+    background: #00aaff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.services{
+    padding: 60px 10%;
+    text-align: center;
+}
+.services h2{
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+.cards{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card{
+    width: 250px;
+    padding: 25px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    background: #fafafa;
+}
+.icon{
+    width: 40px;
+    height: 40px;
+    margin: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+.red{
+    background: #ffb3b3;
+}
+.green{
+    background: #b8ffb8;
+}
+.blue{
+    background: #b3d9ff;
+}
+.card h3{
+    margin-bottom: 10px;
+}
+.about{
+    padding: 60px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+.about-image img{
+    width: 350px;
+    border-radius: 10px;
+}
+.about-text{
+    max-width: 400px;
+}
+.about-text span{
+    color: red;
+    font-size: 14px;
+}
+.about-text h2{
+    font-size: 32px;
+    margin: 15px 0;
+}
+.about-text p{
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.about-text a{
+    text-decoration: none;
+    color: #00aaff;
+    font-weight: bold;
+}
